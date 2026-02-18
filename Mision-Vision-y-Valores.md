@@ -1,4 +1,4 @@
-# Salchipapa Software Solutions SA de CV
+# aiktec
 
 ## Misión
 Somos aiktec una empresa dedicada al desarrollo y consultoría de soluciones de software a la medida, brindando calidad, satisfacción y valor a nuestros clientes. Diseñamos, desarrollamos e implementamos sistemas para empresas del sector industrial, comercial y de servicios, utilizando estándares internacionales y las mejores prácticas de la industria para garantizar soluciones eficientes, seguras y alineadas a las necesidades específicas de cada cliente.
