@@ -1,1 +1,1 @@
-Welcome to the salchipapa wiki!
+Welcome to the aiktec wiki!
