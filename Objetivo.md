@@ -1,0 +1,2 @@
+## Objetivos
+Los objetivos que tenemos como empresa es desarrollar una plataforma que quite el cuello de botella que se genera cuando se pasa al equipo de QA. Esto se logrará con un software que permita tener una mayor organización, poniendo reportes donde contengan releases para poder poner los servicios y con estos los features con esto esperando que se logre una mejoría en la organización de los test case.
